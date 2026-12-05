@@ -29,7 +29,8 @@
 
   /* Logo */
   /* Same as the app (src/styles.css .brand): S square 30 px, S and EIZED both 28 px bold, 6 px letter spacing, 4 px gap */
-  .logo { display: inline-flex; align-items: center; gap: 4px; text-decoration: none; }
+  .logo { display: inline-flex; align-items: center; text-decoration: none; }
+  .logo img { display: block; width: 131px; height: 30px; } /* drawn from Bahnschrift (advert/logo-png.js): the same on every phone */
   .logo b { width: 30px; height: 30px; padding-top: 3px; background: var(--blue); color: #fff; display: grid; place-items: center; font: 700 28px/1 var(--font); }
   .logo span { font: 700 28px/30px var(--font); letter-spacing: 6px; padding-top: 5px; color: #E4E7EB; }
 
@@ -143,7 +144,7 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="Seized home"><b>S</b><span>EIZED</span></a>
+  <a class="logo" href="#top" aria-label="Seized home"><img src="img/logo.png" alt="Seized" width="131" height="30"></a>
   <div class="links"><a href="#features">Features</a><a href="#ai">AI</a><a href="#graphs">Graphs</a><a href="#faq">FAQ</a></div>
   <a class="btn primary" href="#download">Download</a>
 </div></nav>
@@ -279,7 +280,7 @@
 </div></section>
 
 <footer id="contact"><div class="wrap">
-  <a class="logo" href="#top" aria-label="Seized"><b>S</b><span>EIZED</span></a>
+  <a class="logo" href="#top" aria-label="Seized"><img src="img/logo.png" alt="Seized" width="131" height="30"></a>
   <div class="tag">Built by marine engineers, for marine engineers.</div>
   <div>Contact: <a href="mailto:engineeringservices429@gmail.com">engineeringservices429@gmail.com</a> · © 2026 Seized</div>
 </div></footer>
