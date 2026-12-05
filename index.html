@@ -29,8 +29,8 @@
 
   /* Logo */
   /* Same as the app (src/styles.css .brand): S square 30 px, S and EIZED both 28 px bold, 6 px letter spacing, 4 px gap */
-  .logo { display: inline-flex; align-items: center; text-decoration: none; }
-  .logo img { display: block; width: 131px; height: 30px; } /* drawn from Bahnschrift (advert/logo-png.js): the same on every phone */
+  .logo { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+  .logo img { display: block; width: 131px; height: 30px; max-width: none; flex-shrink: 0; } /* drawn from Bahnschrift (advert/logo-png.js): the same on every phone */
   .logo b { width: 30px; height: 30px; padding-top: 3px; background: var(--blue); color: #fff; display: grid; place-items: center; font: 700 28px/1 var(--font); }
   .logo span { font: 700 28px/30px var(--font); letter-spacing: 6px; padding-top: 5px; color: #E4E7EB; }
 
