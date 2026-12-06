@@ -100,6 +100,18 @@
   .band b { font: 600 34px var(--font); color: #fff; }
   .band p { color: var(--mute); font-size: 16px; }
 
+  /* NMEA 2000 */
+  .nmea { background: radial-gradient(ellipse at 50% 0%, rgba(30,111,217,.22), transparent 60%); }
+  .flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 18px; align-items: stretch; margin-bottom: 40px; }
+  .flow .node { border: 1px solid var(--line); background: var(--ink2); padding: 24px; display: grid; gap: 8px; align-content: center; }
+  .flow .node b { font: 600 20px var(--font); color: #fff; }
+  .flow .node span { color: var(--mute); font-size: 15px; }
+  .flow .node.hi { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue), 0 0 40px rgba(30,111,217,.35); }
+  .flow .arrow { align-self: center; font: 600 28px var(--mono); color: var(--blue); }
+  .band.n2k b { font-size: 28px; }
+  .n2k-note { margin-top: 28px; color: #C9D1DB; font-size: 17px; }
+  .n2k-note a { color: var(--blue); }
+  @media (max-width: 900px) { .flow { grid-template-columns: 1fr; } .flow .arrow { justify-self: center; transform: rotate(90deg); } }
   /* Download */
   .download { text-align: center; }
   .download .head { margin: 0 auto 36px; justify-items: center; }
@@ -146,7 +158,7 @@
 
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="Seized home"><img src="img/logo.png" alt="Seized" width="131" height="30"></a>
-  <div class="links"><a href="#features">Features</a><a href="#ai">AI</a><a href="#graphs">Graphs</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#features">Features</a><a href="#nmea">NMEA 2000</a><a href="#ai">AI</a><a href="#graphs">Graphs</a><a href="#faq">FAQ</a></div>
   <a class="btn primary" href="#download">Download</a>
 </div></nav>
 
@@ -176,6 +188,23 @@
     <div class="feature"><div class="n">07 / Documents</div><h3>Manuals, drawings, certificates</h3><p>Filed against equipment, searchable, with expiry dates tracked for surveys and certificates.</p></div>
     <div class="feature"><div class="n">08 / Handover</div><h3>Rotation in one click</h3><p>A handover report for the relief Chief: overdue jobs, what is due, open repairs, orders, spares and notes, as one PDF.</p></div>
   </div>
+</div></section>
+
+<section id="nmea" class="nmea"><div class="wrap">
+  <div class="head"><div class="kick">⚡ NMEA 2000 integration</div><h2>Your yacht fills in its own logs.</h2><p>Plug Seized into the yacht's NMEA 2000 network and the readings record themselves. Engine hours, temperatures, pressures, generator load, tank levels: straight off the backbone and into your watch logs, every log, on time, with nobody holding a pen.</p></div>
+  <div class="flow">
+    <div class="node"><b>Engines · gensets · tanks</b><span>Already talking on your NMEA 2000 backbone</span></div>
+    <div class="arrow">→</div>
+    <div class="node hi"><b>Seized gateway</b><span>One small box on the backbone. We supply it.</span></div>
+    <div class="arrow">→</div>
+    <div class="node"><b>Your watch logs</b><span>Filled in, graphed and flagged against limits</span></div>
+  </div>
+  <div class="band n2k">
+    <div><b>No typing</b><p>The readings your crew copy off gauges every watch arrive by themselves, exactly as the sensors read them.</p></div>
+    <div><b>No gaps</b><p>Night watches, passages, busy days in port: the log is complete every time, so the graphs show the full story.</p></div>
+    <div><b>No misses</b><p>A bearing creeping up or a coolant temperature drifting is on the graph and flagged in red before anyone has walked the engine room.</p></div>
+  </div>
+  <p class="n2k-note">Rolling out to yachts now. <a href="mailto:engineeringservices429@gmail.com?subject=Seized%20NMEA%202000%20gateway">Ask us about the gateway</a>: we send it set up for your yacht.</p>
 </div></section>
 
 <section id="ai" class="grid-bg"><div class="wrap">
